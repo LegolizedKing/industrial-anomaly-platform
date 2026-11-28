@@ -9,7 +9,7 @@
 - [x] Build an operator dashboard for scoring and recent alerts.
 - [x] Add Docker Compose packaging and a reproducible demo script.
 - [x] Verify the full container build and startup on a Docker-enabled runner.
-- [ ] Finalize the release after review of pull request #1.
+- [ ] Verify the portfolio demo on the default branch after merging pull request #1.
 
 ## Try CSV ingestion
 
