@@ -4,10 +4,10 @@ Score industrial sensor readings, identify the sensor driving each alert, and re
 
 ## Local demo
 
-From the development branch, run:
+With Docker Compose and Python 3 installed, run from the repository root:
 
 ```sh
-docker compose up --build -d
+docker compose up --build --wait
 python demo.py
 ```
 
